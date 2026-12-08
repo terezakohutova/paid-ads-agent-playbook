@@ -1,4 +1,4 @@
-<img src=".github/brand/header.png" alt="Acc. No. 002 · Paid Ads Agent Playbook: Google Ads and Meta Ads audit agents, tested blind against a known answer." width="100%">
+<img src=".github/brand/header.png" alt="Paid Ads Agent Playbook: Google Ads and Meta Ads audit agents, tested blind against a known answer." width="100%">
 
 # Paid Ads Agent Playbook
 
@@ -104,4 +104,4 @@ MIT, see [LICENSE](LICENSE).
 
 ---
 
-<sub>Acc. No. 002 in <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
+<sub>Part of <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
