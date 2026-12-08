@@ -1,3 +1,5 @@
+<img src=".github/brand/header.png" alt="Acc. No. 002 · Paid Ads Agent Playbook: Google Ads and Meta Ads audit agents, tested blind against a known answer." width="100%">
+
 # Paid Ads Agent Playbook
 
 [![CI](https://github.com/terezakohutova/paid-ads-agent-playbook/actions/workflows/tests.yml/badge.svg)](https://github.com/terezakohutova/paid-ads-agent-playbook/actions/workflows/tests.yml)
@@ -99,3 +101,7 @@ most Linux). Run the tests with `python -m unittest discover -s tests`.
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+<sub>Acc. No. 002 in <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
